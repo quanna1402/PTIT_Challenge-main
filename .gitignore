@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+*.log
+.DS_Store
+coverage/
+test-results/
+playwright-report/
+
+# Auto-generated data backup
+data/*.json
+data/*.tmp
